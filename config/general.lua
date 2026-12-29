@@ -7,6 +7,8 @@ return {
    status_update_interval = 1000,
    audible_bell = 'Disabled',
    unicode_version = 14,
+   bidi_enabled = true,
+   bidi_direction = 'AutoLeftToRight',
    set_environment_variables = {
       AGY_CLI_DISABLE_ESCAPE_SEQUENCE_OPTIMIZATIONS = '1',
    },
