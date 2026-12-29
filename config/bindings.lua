@@ -203,8 +203,9 @@ local keys = {
    -- panes: scroll pane
    { key = 'u',        mods = mod.SUPER, action = act.ScrollByLine(-5) },
    { key = 'd',        mods = mod.SUPER, action = act.ScrollByLine(5) },
-   { key = 'PageUp',   mods = 'NONE',    action = act.ScrollByPage(-0.75) },
-   { key = 'PageDown', mods = 'NONE',    action = act.ScrollByPage(0.75) },
+   { key = 'PageUp',   mods = 'SHIFT',   action = act.ScrollByPage(-0.75) },
+   { key = 'PageDown', mods = 'SHIFT',   action = act.ScrollByPage(0.75) },
+   { key = 'Enter',    mods = 'SHIFT',   action = act.SendString('\x1b\r') },
 
    -- key-tables --
    -- resizes fonts

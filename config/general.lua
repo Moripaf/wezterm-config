@@ -6,6 +6,10 @@ return {
    exit_behavior_messaging = 'Verbose',
    status_update_interval = 1000,
    audible_bell = 'Disabled',
+   unicode_version = 14,
+   set_environment_variables = {
+      AGY_CLI_DISABLE_ESCAPE_SEQUENCE_OPTIMIZATIONS = '1',
+   },
 
    scrollback_lines = 20000,
 
